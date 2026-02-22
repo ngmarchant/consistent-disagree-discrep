@@ -35,8 +35,17 @@ This code is released under the MIT License. See the `LICENSE` file for details.
 
 ## Citation
 
-If you use this codebase in your research, please cite our ICLR'26 submission (citation coming soon).
+If you use this codebase in your research, please cite our ICLR'26 submission.
 
----
+```bibtex
+@inproceedings{
+marchant2026on,
+title={On the Bayes Inconsistency of Disagreement Discrepancy Surrogates},
+author={Neil G Marchant and Andrew Craig Cullen and Feng Liu and Sarah Monazam Erfani},
+booktitle={The Fourteenth International Conference on Learning Representations},
+year={2026},
+url={https://openreview.net/forum?id=VwCyRQJ51H}
+}
+```
 
 For questions or issues, please open an issue on the repository or contact the authors.
